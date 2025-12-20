@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Registration Form</title>
+</head>
+<body>
+        <h1>REGISTRATION FORM</h1>
+
+        <form>
+            <label for="name">Name</label>
+            <input type="text" name="name">
+            <br><br>
+            <label for="roll">Roll Number</label>
+            <input type="text" name="roll">
+            <br><br>
+            <label>Year</label>
+
+                <input type="radio" name="year" value="1"> 1
+                <input type="radio" name="year" value="2"> 2
+                <input type="radio" name="year" value="3"> 3
+                <input type="radio" name="year" value="4"> 4
+
+            <br><br>
+            <label>Languages Known</label>
+
+                <input type="checkbox" name="lang" value="C"> C<br>
+                <input type="checkbox" name="lang" value="C++"> C++<br>
+                <input type="checkbox" name="lang" value="JAVA"> JAVA<br>
+                <input type="checkbox" name="lang" value="WADS"> WADS<br>
+                <input type="checkbox" name="lang" value="BEE"> BEE<br>
+                <input type="checkbox" name="lang" value="CN"> CN<br>
+                <input type="checkbox" name="lang" value="C#"> C#
+            <br><br>
+            <label for="address">Address</label>
+            <textarea name="address" rows="3"></textarea>
+            <br><br>
+            <label for="branch">Branch</label>
+            <select name="branch">
+                <option value="">-- Select Branch --</option>
+                <option value="CSE Core">CSE Core</option>
+                <option value="CSE AI">CSE AI</option>
+                <option value="ECE">ECE</option>
+                <option value="MECH">MECH</option>
+            </select>
+            <br><br>   
+                <input type="reset" value="Reset">
+                <input type="submit" value="Submit">
+        </form>
+
+</body>
+</html>
